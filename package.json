@@ -1,0 +1,16 @@
+{
+  "name": "calculater_resume",
+  "version": "1.0.0",
+  "description": "it's a calculater with html,css,bootstrapand javascript for my resume",
+  "license": "ISC",
+  "author": "Alitohidloo",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "liveserver": "^0.1.20"
+  }
+}
